@@ -1,0 +1,128 @@
+{
+  "title": "Ahmad Portfölj",
+  "role": "IT-specialist och utvecklare",
+  "subtitle": "Ahmad AlSabbagh | IT-specialist och utvecklare",
+  "error_with_status": "Ett fel uppstod på servern",
+  "404": "Den här sidan kunde inte hittas.",
+  "404_subtitle": "Du kan antingen stanna eller gå tillbaka till början.",
+  "back": "Tillbaka till hemmet",
+  "error_without_status": "Ett fel uppstod på servern",
+  "contact_title": "Kostenloses Projektangebot",
+  "contact_subtitle": "Haben Sie Fragen? Sind Sie bereit, Kosten zu senken und neue Einnahmen zu generieren? Oder möchten Sie einfach nur Hallo sagen? Schreiben Sie uns eine Nachricht.",
+  "form_name": "Wie ist Ihr Name? *",
+  "form_email": "Wie lautet Ihre E-Mail-Adresse? *",
+  "form_phone": "Wie lautet Ihre Telefonnummer?",
+  "form_company": "Was ist Ihre Firma?",
+  "form_message": "Geben Sie hier Ihre Nachricht ein",
+  "form_terms": "Ich habe die AGB von gelesen und akzeptiere sie.",
+  "form_privacy": "Service & Datenschutz *",
+  "form_send": "Nachricht senden",
+  "accept": "Acceptera",
+  "sv": "Svenska",
+  "eng": "English",
+  "deu": "Deutsch",
+  "zho": "简体中文",
+  "prt": "󠁥󠁮󠁧󠁿Português",
+  "ind": "󠁥󠁮󠁧󠁿Bahasa Indonesia",
+  "ara": "󠁥󠁮󠁧󠁿العربيّة",
+  "notif_msg": "Dies ist ein Beispiel für eine Nachricht, die häufig für wichtige Informationen für Besucher oder Benutzer verwendet wird. Bitte klicken Sie auf die Schaltfläche neben, um diese Nachricht zu schließen.",
+  "cv_link": "AhmadAlsabbagh_CV_SV.pdf",
+  "download_cv":"Ladda ner CV", 
+  "explore": "utforska",
+  "contact": "kontakta",
+  "femine-landing": {
+    "header_language": "språk",
+    "header_theme": "Temaläge",
+    "header_dark": "mörk",
+    "header_light": "ljus",
+    "header_home": "hem",
+    "header_about": "handla om",
+    "header_services": "tjänster",
+    "header_my-work": "meine Arbeit",
+    "header_testimonials": "testimonials",
+    "header_blog": "blog",
+    "header_contact": "kontakta",
+    "banner_greeting": "Hallå världen!",
+    "banner_me": "Jag är Ahmad",
+    "banner_desc": "System, moln, automatisering och mjukvaruutveckling.",
+    "timeline_experience": "ARBETSERFARENHET",
+    "timeline_skill": "SKICKLIGHET OCH KOMPETENS",
+    "counter_completed": "Abgeschlossenes Projekt",
+    "counter_hour": "Arbeitsstunde",
+    "counter_happy": "Glückliche Kunden",
+    "services_title": "Dienstleistungen",
+    "services_desc": "Mit gegenseitigem Respekt und Vertrauen arbeiten",
+    "gallery_title": "Meine",
+    "gallery_titleBold": "Arbeit",
+    "gallery_nodata": "Noch keine Daten zum Anzeigen",
+    "testi_title": "Was",
+    "testi_titleBold": "Client Said",
+    "testi_title2": "Lass uns zusammenarbeiten",
+    "testi_desc": "Der Schlüssel zum Aufbau langfristiger Beziehungen ist Vertrauen. Ich nehme die Verantwortung, Ihr Entwicklungspartner zu sein, ernst. Meine Designvereinbarung gibt Ihnen die Gewissheit, dass Ihr geistiges Eigentum geschützt ist.",
+    "testi_button": "Stellt mich ein",
+    "blog_title": "neueste",
+    "blog_titlebold": "post",
+    "blog_desc": "Alle meine Beiträge anzeigen",
+    "read_more": "Weiterlesen",
+    "footer_contact": "Maila mig",
+    "footer_hello": "Sag hallo",
+    "contact_title": "Kontakt",
+    "form_name": "Wie ist Ihr Name? *",
+    "form_email": "Wie lautet Ihre E-Mail-Adresse? *",
+    "form_message": "Geben Sie hier Ihre Nachricht ein",
+    "form_send": "Nachricht senden",
+    "skills":{
+      "graphic_design":"Grafisk design", 
+      "web_dev": "Webbutveckling",
+      "photography": "Fotografi",
+      "management": "Förvaltning",
+      "marketing": "Marknadsföring",
+      "maintenance": "Underhåll av dator och mobi"
+    },
+    "experience":{
+      "exp1":{
+        "title": "Webbfrilansare och volontär",
+        "time": "2019 - Närvarande",
+        "location": "På nätet"
+      },
+      "exp2":{
+        "title": "Chef för IT-avdelningen",
+        "time": "Maj 2019 – Sep 2019",
+        "location": "SVENSKA KVINNORS DEMOKRATISKA NATIONALFÖRENING – Malmö, Sweden"
+      },
+      "exp3":{
+        "title": "Frontend React webbutvecklare",
+        "time": "Jan 2019 – Apr 2019",
+        "location": "Talent Without Borders  – Malmö, Sweden"
+      },
+      "exp4":{
+        "title": "Grundare, VD och chef",
+        "time": "Jan 2005 – Jan 2013",
+        "location": "ALSABBAGH Company- Damascus, Syria"
+      }
+    },
+    "services":{
+      "serv1": {
+        "name": "Webbutveckling",
+        "description": "Webbutveckling"
+      },
+      "serv2":{
+        "name": "Grafisk design",
+        "description": "Grafisk design"
+      },
+      "serv3":{
+        "name": "Marknadsföring",
+        "description": "Marknadsföring"
+      },
+      "serv4":{
+        "name": "Förvaltning",
+        "description": "Förvaltning"
+      },
+      "serv5":{
+        "name": "Underhåll av dator och mobi",
+        "description": "Underhåll av dator och mobil"
+      }
+    }
+  }
+}
+
